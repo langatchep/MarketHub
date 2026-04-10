@@ -26,6 +26,7 @@ import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import androidx.navigation.compose.rememberNavController
 import com.ian.markethub.R
+import com.ian.markethub.navigation.ROUT_REGISTER
 import com.ian.markethub.ui.theme.neworange
 
 @Composable
@@ -76,7 +77,7 @@ fun OnboardingScreen(navController: NavController){
         )
         Spacer(modifier = Modifier.height(20.dp)) 
         Button(
-            onClick = { },
+            onClick = { navController.navigate(ROUT_REGISTER) },
             colors = ButtonDefaults.buttonColors(neworange),
             shape = RoundedCornerShape(10.dp),
             modifier = Modifier.width(350.dp)

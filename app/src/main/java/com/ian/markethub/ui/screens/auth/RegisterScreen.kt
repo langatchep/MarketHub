@@ -41,6 +41,7 @@ import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import androidx.navigation.compose.rememberNavController
 import com.ian.markethub.R
+import com.ian.markethub.navigation.ROUT_LOGIN
 import com.ian.markethub.ui.theme.neworange
 
 @Composable
@@ -139,7 +140,7 @@ fun RegisterScreen(navController: NavController){
             Text(text = "Register")
         }
         Spacer(modifier = Modifier.height(20.dp))
-        TextButton(onClick = {}){
+        TextButton(onClick = {navController.navigate(ROUT_LOGIN)}){
             Text(text = "Already have an account? Login")
         }
     }
