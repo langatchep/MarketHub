@@ -10,6 +10,7 @@ import com.ian.markethub.ui.screens.about.AboutScreen
 import com.ian.markethub.ui.screens.auth.LoginScreen
 import com.ian.markethub.ui.screens.auth.RegisterScreen
 import com.ian.markethub.ui.screens.home.HomeScreen
+import com.ian.markethub.ui.screens.intent.IntentScreen
 import com.ian.markethub.ui.screens.onboarding.OnboardingScreen
 import com.ian.markethub.ui.screens.payment.PaymentScreen
 import com.ian.markethub.ui.screens.service.ServiceScreen
@@ -54,6 +55,13 @@ fun AppNavHost(
         composable(ROUT_SERVICE) {
             ServiceScreen(navController)
         }
+
+        composable(ROUT_INTENT) {
+            IntentScreen(navController)
+        }
+
+
+
 
     }
 

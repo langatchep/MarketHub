@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.ArrowForward
 import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.Search
@@ -42,6 +43,7 @@ import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import androidx.navigation.compose.rememberNavController
 import com.ian.markethub.R
+import com.ian.markethub.navigation.ROUT_INTENT
 import com.ian.markethub.ui.theme.neworange
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -66,14 +68,40 @@ fun HomeScreen(navController: NavController) {
 
             },
             actions = {
-                Icon(
-                    imageVector = Icons.Default.Notifications,
-                    contentDescription = "notification"
-                )
-                Icon(
-                    imageVector = Icons.Default.ShoppingCart,
-                    contentDescription = "ShoppingCart"
-                )
+
+
+
+                IconButton(onClick = {}) {
+
+                    Icon(
+                        imageVector = Icons.Default.Notifications,
+                        contentDescription = "notification"
+                    )
+                }
+
+
+                IconButton(onClick = {}) {
+
+                    Icon(
+                        imageVector = Icons.Default.ShoppingCart,
+                        contentDescription = "ShoppingCart"
+                    )
+                }
+
+                IconButton(onClick = {
+                    navController.navigate(ROUT_INTENT)
+
+                }) {
+
+                    Icon(
+                        imageVector = Icons.Default.ArrowForward,
+                        contentDescription = ""
+                    )
+                }
+
+
+
+
             },
             colors = TopAppBarDefaults.topAppBarColors(
                 containerColor = neworange,
@@ -83,6 +111,10 @@ fun HomeScreen(navController: NavController) {
             )
         )
         //End of Top app bar
+
+
+
+
         Spacer(modifier = Modifier.height(20.dp))
     //Searchbar
     var search by remember { mutableStateOf("") }
