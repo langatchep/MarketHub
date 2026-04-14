@@ -13,14 +13,16 @@ import com.ian.markethub.ui.screens.home.HomeScreen
 import com.ian.markethub.ui.screens.intent.IntentScreen
 import com.ian.markethub.ui.screens.onboarding.OnboardingScreen
 import com.ian.markethub.ui.screens.payment.PaymentScreen
+import com.ian.markethub.ui.screens.scaffold.ScaffoldScreen
 import com.ian.markethub.ui.screens.service.ServiceScreen
+import com.ian.markethub.ui.screens.splash.SplashScreen
 
 
 @Composable
 fun AppNavHost(
     modifier: Modifier = Modifier,
     navController: NavHostController = rememberNavController(),
-    startDestination: String = ROUT_ONBOARDING
+    startDestination: String = ROUT_SPLASH
 ) {
 
     NavHost(
@@ -61,7 +63,13 @@ fun AppNavHost(
         }
 
 
+        composable(ROUT_SPLASH) {
+            SplashScreen(navController)
+        }
 
+        composable(ROUT_SCAFFOLD) {
+            ScaffoldScreen(navController)
+        }
 
     }
 
