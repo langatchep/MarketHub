@@ -37,8 +37,7 @@ import androidx.navigation.compose.rememberNavController
 import com.ian.markethub.ui.theme.neworange
 
 @OptIn(ExperimentalMaterial3Api::class)
-@OptIn(ExperimentalMaterial3Api::class)
-@OptIn(ExperimentalMaterial3Api::class)
+
 @Composable
 fun ScaffoldScreen(navController: NavController){
 
